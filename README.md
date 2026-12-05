@@ -81,7 +81,6 @@ Virtual machine provisioning, Ubuntu installation, resource allocation, virtual 
 
 ## Documentation
 - [Full installation walkthrough (29 screenshots)](installation.md)
-- [Post-installation validation checklist](validation.md)
 
 ## Future improvements
 Complete package updates, verify network and DNS connectivity, check VMware guest tools, practice permissions and user management, configure firewall rules, and create a recovery snapshot. These are planned activities, not completed claims.
