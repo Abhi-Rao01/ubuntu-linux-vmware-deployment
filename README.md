@@ -45,19 +45,19 @@ flowchart TD
 ## Deployment evidence
 
 ### Review final VM configuration
-![Review final VM configuration](screenshots/09-review-final-vm-configuration.png)
+![Review final VM configuration](09-review-final-vm-configuration.png)
 
 ### Review installation and ext4 partition
-![Review installation and ext4 partition](screenshots/22-review-installation-and-ext4-partition.png)
+![Review installation and ext4 partition](22-review-installation-and-ext4-partition.png)
 
 ### Confirm installation completion and restart
-![Confirm installation completion and restart](screenshots/23-confirm-installation-completion-and-restart.png)
+![Confirm installation completion and restart](23-confirm-installation-completion-and-restart.png)
 
 ### Confirm Ubuntu welcome screen
-![Confirm Ubuntu welcome screen](screenshots/26-confirm-ubuntu-welcome-screen.png)
+![Confirm Ubuntu welcome screen](26-confirm-ubuntu-welcome-screen.png)
 
 ### Verify Ubuntu release in terminal
-![Verify Ubuntu release in terminal](screenshots/29-verify-ubuntu-release-in-terminal.png)
+![Verify Ubuntu release in terminal](29-verify-ubuntu-release-in-terminal.png)
 
 ## Validation results
 
@@ -80,8 +80,8 @@ flowchart TD
 Virtual machine provisioning, Ubuntu installation, resource allocation, virtual disk configuration, NAT configuration, local account setup, Linux terminal fundamentals and technical documentation.
 
 ## Documentation
-- [Full installation walkthrough (29 screenshots)](docs/installation.md)
-- [Post-installation validation checklist](docs/validation.md)
+- [Full installation walkthrough (29 screenshots)](installation.md)
+- [Post-installation validation checklist](validation.md)
 
 ## Future improvements
 Complete package updates, verify network and DNS connectivity, check VMware guest tools, practice permissions and user management, configure firewall rules, and create a recovery snapshot. These are planned activities, not completed claims.
